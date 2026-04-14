@@ -1,0 +1,11 @@
+*.fastq
+*.bam
+*.bai
+*.bcf.gz
+*.fa
+*.amb
+*.ann
+*.bwt
+*.pac
+*.sa
+*.tar.gz
